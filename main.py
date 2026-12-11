@@ -9,10 +9,9 @@ app = FastAPI(title="Object Description API")
 @app.get("/")
 def home():
     return {
-        "message": "Object Description API is running successfully!"
-    }
+        "message": "Object Description API is running successfull!"}
 
-
+        
 # Input data structure
 class ObjectInput(BaseModel):
     object: str
